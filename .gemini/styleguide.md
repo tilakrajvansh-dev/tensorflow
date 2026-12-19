@@ -8,7 +8,7 @@ long-term maintainability while minimizing unnecessary or low-value comments.
 
 ## Alignment with TensorFlow Contribution Guidelines
 
-This style guide is aligned with TensorFlow’s official contribution guidelines:
+This style guide is aligned with TensorFlow’s official contribution guidelines: and it is batter 
 https://github.com/tensorflow/tensorflow/blob/master/CONTRIBUTING.md
 
 The following rules are derived from TensorFlow contribution requirements and
